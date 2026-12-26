@@ -1,0 +1,4 @@
+# Development, tests and linting
+httpx>=0.26,<1
+pytest>=8,<10
+ruff>=0.6

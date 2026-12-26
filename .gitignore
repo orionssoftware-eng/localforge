@@ -1,0 +1,25 @@
+# Dipendenze e build frontend
+frontend/node_modules/
+frontend/build/
+
+# Python
+backend/__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Database locale / stato
+*.db
+*.db-shm
+*.db-wal
+
+# File di sistema Windows
+desktop.ini
+Thumbs.db
+
+# Cartelle progetto e snapshot generati (i progetti utente puntano a cartelle esterne)
+backend/projects/
+backend/snapshots/

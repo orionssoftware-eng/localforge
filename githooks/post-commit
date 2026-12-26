@@ -1,0 +1,12 @@
+#!/bin/sh
+# Incrementa la versione applicazione nel DB ad ogni git commit effettuato.
+repo_root="$(git rev-parse --show-toplevel 2>/dev/null)" || exit 0
+script="$repo_root/backend/bump_version.py"
+[ -f "$script" ] || exit 0
+
+if command -v python >/dev/null 2>&1; then
+  python "$script" >/dev/null 2>&1 || true
+elif command -v python3 >/dev/null 2>&1; then
+  python3 "$script" >/dev/null 2>&1 || true
+fi
+exit 0
